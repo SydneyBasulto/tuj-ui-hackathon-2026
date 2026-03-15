@@ -52,4 +52,26 @@ Framework Used:
 
 ## How to Run the Project
 
-1. Clone the repository:
+### Option 1: Run with Live Server (Recommended)
+
+1. Download or clone the repository: 
+git clone https://github.com/SydneyBasulto/tuj-ui-hackathon-2026
+
+or download the ZIP from GitHub and extract it.
+
+2. Open the project folder in **Visual Studio Code**.
+
+3. Install the **Live Server** extension (if not already installed):
+   - Go to Extensions
+   - Search for **Live Server** by Ritwick Dey
+   - Install the extension
+
+4. Right-click on `index.html` in the file explorer.
+
+5. Select:
+
+
+Open with Live Server
+
+
+6. The project will open in your browser at a local address
